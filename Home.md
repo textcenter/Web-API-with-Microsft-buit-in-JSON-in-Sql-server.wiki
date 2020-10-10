@@ -1,0 +1,1 @@
+![](https://textcenter.vdap.com/css/Image/TextCenterIcon.png) Text Center
