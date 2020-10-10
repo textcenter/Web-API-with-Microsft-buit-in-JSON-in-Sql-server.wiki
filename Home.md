@@ -1,1 +1,1 @@
-![Text Center](https://textcenter.vdap.com/css/Image/TextCenterIcon.png) Text Center
+![Text Center](https://textcenter.vdap.com/css/Image/TextCenterIcon.png) ## **TextCenter.vdap.com**
