@@ -1,4 +1,5 @@
-![Text Center](https://textcenter.vdap.com/css/Image/TextCenterIcon.png) [Textcenter.vdap.com](Textcenter.vdap.com)
+![](https://textcenter.vdap.com/img/logo.png)
+[Textcenter.vdap.com](https://textcenter.vdap.com/img/logo.png)
 
 Welcome to the Web-API-with-Microsft-buit-in-JSON-in-Sql-server projects. 
 We are, textcenter.vdap.com, providing SMS, MMS service to businesses with a text application. The business  employees using to communication with their customers. 
